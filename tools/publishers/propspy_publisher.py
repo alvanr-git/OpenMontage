@@ -63,6 +63,23 @@ SANITY_CMS_CONFIG: dict[str, str] = {
     "dataset": "production",
 }
 
+SHARED_SOCIAL_APPLIANCES: dict[str, Any] = {
+    "host_ip": "136.112.173.189",
+    "postiz_url": "https://social.136.112.173.189.nip.io",
+    "chatbotx_url": "https://app.136.112.173.189.nip.io",
+    "postiz_organization_id": "e9202e2c-966f-4d97-b726-0669e549fa26",
+    "channels": {
+        "propertyspy": {
+            "instagram": "cbx_ig_17841447676776616",
+            "facebook": "cbx_fb_102998868670352",
+        },
+        "alvanassets": {
+            "instagram": "cbx_ig_17841453634296195",
+            "facebook": "cbx_fb_387407744465106",
+        },
+    },
+}
+
 
 class PropSpyPublisher(BaseTool):
     name = "propspy_publisher"
@@ -280,6 +297,7 @@ class PropSpyPublisher(BaseTool):
                 "drive_folders": SHARED_DRIVE_FOLDERS,
                 "canva_folders": SHARED_CANVA_FOLDERS,
                 "sanity": SANITY_CMS_CONFIG,
+                "social_appliances": SHARED_SOCIAL_APPLIANCES,
             },
             "cloud_sync": cloud_sync_status,
         }
