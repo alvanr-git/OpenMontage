@@ -16,8 +16,10 @@ Follow these 5 core rules for the development overview (`description`):
 1. **Length & Structure:**
    - **150 to 220 words** divided into exactly **3 concise paragraphs**:
      - **Paragraph 1 (The Development & Developer):** Name the project, developer pedigree, district/neighborhood, and architectural positioning.
-     - **Paragraph 2 (Connectivity & Micro-Market Context):** Highlight nearby MRT stations, expressways, schools, and nearby landmark enclaves or comparable developments.
-     - **Paragraph 3 (Investment Merits & Layouts):** Tenure, unit mix highlights, price positioning, and appeal to owner-occupiers vs. investors.
+     - **Paragraph 2 (Lived Micro-Moment, Connectivity & Micro-Market Context):** Translate the project's strongest lifestyle or connectivity advantage into a concrete, relatable daily moment (e.g., sheltered morning commute, walking kids to a 1km primary school, or unobstructed park views without highway noise — never generic brochure fluff), grounded in exact MRT stations, expressways, schools, and comparable developments.
+     - **Paragraph 3 (Investment Merits, Honest Buyer Fit & Layouts):** Tenure, unit mix highlights, price positioning, clear buyer fit (including any honest trade-off such as entry PSF vs. nearby resale or compact vs. family layouts), and appeal to owner-occupiers vs. investors.
+
+   *(Keep prose crisp and avoid em-dashes `—` in public website copy.)*
 
 2. **Anchor Phrases to Naturally Include:**
    Include at least **3 to 4** of the following exact or near-exact high-intent phrases so the PropertySpy frontend can auto-link them contextually:

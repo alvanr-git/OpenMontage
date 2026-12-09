@@ -90,3 +90,24 @@ All Telegram bot responses, watchdog alerts, and conversational recommendations 
 3. **Conversational Follow-Up Hook**: Close with a short, 1-sentence prompt inviting deeper output only if desired (e.g. `_Want the full TikTok video script or neighbor mailer pitch for this?_`).
 4. **Exhaustive Mode on Demand Only**: Only provide complete multi-part breakdowns, full video scripts, or deep financial models when Alvan explicitly requests "more", "full breakdown", "script", "deep dive", or "all angles".
 
+---
+
+## 5. The "Micro-Moment Scene -> Hard Proof" Copywriting Standard
+
+Applies to ALL website copy, listing descriptions, project descriptions, guides, articles, and social captions.
+
+### Core Principle (Mental Simulation + Rational Proof)
+Buyers remember vivid everyday scenes longer than dry feature lists, **but** in S$1.5M+ Singapore real estate they will not act without concrete data. Never choose Scene *instead of* Facts — always pair them in sequence:
+
+1. **Translate the #1 Feature into a Hyper-Specific Lived Micro-Moment**:
+   - **AVOID dry feature dumps**: *"9.2m wide frontage, 2-car porch, freehold."*
+   - **AVOID generic brochure clichés**: *"Arrive home to timeless resort-style luxury and refined elegance."*
+   - **USE lived everyday scenes**: *"It is 7:20am on a rainy Tuesday and neither of you has to shuffle cars out of the porch before the school run, because this 9.2m frontage parks two cars side by side."*
+2. **Immediately Anchor With Hard Proof**:
+   - Follow the micro-moment with verifiable specs, URA caveat context, land/built-up area, school distance, walking minutes to MRT, or stamp-duty/yield math (e.g., *"Freehold D15 inter-terrace, 2,150 sqft land, within 1km of Kong Hwa School"*).
+3. **Radical Honesty ("Name the Catch Upfront")**:
+   - High-intent Singapore buyers immediately look for what is wrong. Proactively naming the real trade-off (e.g., afternoon west sun on specific stacks, shorter remaining lease on a high-yield resale unit, HDB EIP quota, or 10-year holding cost vs. entry price) builds institutional trust and filters for serious buyers.
+4. **Clean Editorial Hygiene**:
+   - Avoid em-dashes (`—`) in public website articles, guides, listing descriptions, and project dossiers; use clean commas, colons, or short sentences instead.
+
+
