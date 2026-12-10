@@ -72,10 +72,12 @@ SHARED_SOCIAL_APPLIANCES: dict[str, Any] = {
         "propertyspy": {
             "instagram": "cbx_ig_17841447676776616",
             "facebook": "cbx_fb_102998868670352",
+            "youtube": "cmxhkv8qa0003o06yw0vby1l6",
         },
         "alvanassets": {
             "instagram": "cbx_ig_17841453634296195",
             "facebook": "cbx_fb_387407744465106",
+            "youtube": "cmxhkjx770001o06ypiffowel",
         },
     },
 }
