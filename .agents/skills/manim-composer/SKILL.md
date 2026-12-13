@@ -1,6 +1,7 @@
 ---
 name: manim-composer
-description: "Trigger when: (1) User wants to create an educational/explainer video, (2) User has a vague concept they want."
+description: >-
+  Trigger when: (1) User wants to create an educational/explainer video, (2) User has a vague concept they want.
   Transforms vague video ideas into detailed scene-by-scene plans (scenes.md). Conducts research, asks clarifying questions about audience/scope/focus, and outputs comprehensive scene specifications ready for implementation with ManimCE or ManimGL.
   Use this BEFORE writing any Manim code. This skill plans the video; use manimce-best-practices or manimgl-best-practices for implementation.
 ---
