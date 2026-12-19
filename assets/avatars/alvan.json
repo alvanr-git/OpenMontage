@@ -1,0 +1,85 @@
+{
+  "name": "Alvan (Assets with Alvan)",
+  "brand": "alvanassets",
+  "style_playbook": "styles/assets-with-alvan.yaml",
+  "source_drive_folder": "G:/My Drive/Me/Avatar/use",
+  "ready_pack_folder": "G:/My Drive/Me/Avatar/ready",
+  "reference_photos_360": {
+    "front_neutral": "G:/My Drive/Me/Avatar/use/IMG20261213170604.jpg",
+    "front_smile": "G:/My Drive/Me/Avatar/use/IMG20261213170607.jpg",
+    "three_quarter_left": "G:/My Drive/Me/Avatar/use/IMG20261213170612.jpg",
+    "profile_left": "G:/My Drive/Me/Avatar/use/IMG20261213170635.jpg",
+    "profile_right": "G:/My Drive/Me/Avatar/use/IMG20261213170657.jpg",
+    "back": "G:/My Drive/Me/Avatar/use/IMG20261213170744.jpg",
+    "presenter_seated": "G:/My Drive/Me/Avatar/ready/alvan_presenter_seated.jpg"
+  },
+  "training_videos": {
+    "primary_compressed_47s": "G:/My Drive/Me/Avatar/ready/alvan_digital_twin_primary_47s.mp4",
+    "raw_clips": [
+      "G:/My Drive/Me/Avatar/use/test00002831.mp4",
+      "G:/My Drive/Me/Avatar/use/test00006352.mp4",
+      "G:/My Drive/Me/Avatar/use/test.mp4",
+      "G:/My Drive/Me/Avatar/use/test00008997.mp4",
+      "G:/My Drive/Me/Avatar/use/test00001596.mp4"
+    ]
+  },
+  "voice_clone_audio": {
+    "wav_48k_mono_normalized": "G:/My Drive/Me/Avatar/ready/alvan_voice_clone_all_2m26s.wav",
+    "mp3_192k_normalized": "G:/My Drive/Me/Avatar/ready/alvan_voice_clone_all_2m26s.mp3",
+    "total_duration_seconds": 146.3
+  },
+  "heygen": {
+    "api_status": "active",
+    "uploaded_asset_ids": {
+      "alvan_front_neutral": "71a77208b4244c7e857326acd85a4686",
+      "alvan_front_smile": "425b6abba2b54aeea1e3bd034a9efd67",
+      "alvan_presenter_seated": "6fff61a2e7a9440690338392941edac9"
+    },
+    "photo_avatar_ids": {
+      "alvan_presenter_seated": {
+        "avatar_id": "f5a3bd1324d02f6b49752731dbfed1a5",
+        "name": "Alvan Presenter Seated",
+        "supported_api_engines": [
+          "heygen-avatar-6",
+          "heygen-avatar-6-turbo",
+          "avatar_v",
+          "avatar_iv",
+          "avatar_iii"
+        ]
+      },
+      "alvan_front_smile": {
+        "avatar_id": "0c464a340b23504b207dd1c0c599eec5",
+        "name": "Alvan Front Smile",
+        "supported_api_engines": [
+          "heygen-avatar-6",
+          "heygen-avatar-6-turbo",
+          "avatar_v",
+          "avatar_iv",
+          "avatar_iii"
+        ]
+      },
+      "alvan_front_neutral": {
+        "avatar_id": "a482f6aaa2d2b93e93215ed69ba0a145",
+        "name": "Alvan Front Neutral",
+        "supported_api_engines": [
+          "heygen-avatar-6",
+          "heygen-avatar-6-turbo",
+          "avatar_v",
+          "avatar_iv",
+          "avatar_iii"
+        ]
+      }
+    },
+    "digital_twin_look_id": null,
+    "voice_id": null,
+    "preferred_engine": "heygen-avatar-6"
+  },
+  "elevenlabs": {
+    "api_status": "active",
+    "voice_id": "cQk0z8TTCatwk9z4atKs",
+    "creative_flow_id": null,
+    "notes": "Upload alvan_voice_clone_all_2m26s.wav for Instant/Pro Voice Clone; pair with HeyGen Digital Twin (audio_url) or ElevenCreative Flows / Eleven Lipsync.",
+    "voice_name": "Alvan (Assets with Alvan)",
+    "clone_type": "instant"
+  }
+}
