@@ -56,7 +56,7 @@ Grounded in consumer narrative-transportation research and validated across a **
 ## 3. Selectable Creative Frameworks (Options A–H, Pick What Fits the Brief)
 
 ### Option A: 6-Step Viral Reel & Price-Anchor Tour (High-Retention Short-Form)
-Best for Instagram Reels, TikTok, and YouTube Shorts targeting broad discovery and high-intent comment/DM capture (`35–60s`, `vertical_9_16`; validated by `@thealexisquek` 83.6K/582 comments, `@propertygiantsg` 19.3K, `@aaron.oon`):
+Best for Instagram Reels, TikTok, and YouTube Shorts targeting broad discovery and high-intent comment/DM capture (`35–60s`, `vertical_9_16`; validated by `@thealexisquek` 83.6K/582 comments, `@propertygiantsg` 22.7K / 21.3K, `@aaron.oon`):
 1. **0–3s Scroll-Stopping Hook**: Bright exterior/porch/balcony framing + bold price/district/anomaly anchor (`"$3,900,000 D16 Semi-D"`, `"$5.38M Freehold 8-min to Serangoon MRT"`).
 2. **3–8s Visual Bridge**: Fast contextual transition establishing location, frontage, or lived micro-moment.
 3. **8–20s Friend-POV Walkthrough**: Conversational, jargon-free walk-and-talk highlighting spatial flow, kitchen/living volume, or architectural quirk.
@@ -147,3 +147,13 @@ Two optional Singapore real-estate playbooks are available in `styles/`:
 4. **A/B Hook Variants**: When proposing scripts, consider offering two hook angles:
    - *Variant A (Micro-Moment / Contrarian Catch)*: Opens on a relatable lived moment or uncomfortable market truth in the first 3 seconds.
    - *Variant B (Concrete Number / Analytical Blueprint)*: Leads with an unmistakable dollar figure, yield percentage, or URA dataset anomaly.
+
+---
+
+## 5. Deep-Dive Social Media Case Studies
+
+Dedicated per-account teardowns analyzing Reels hooks, pacing, visual craft, engagement rates, and comment mechanics:
+
+| Account | Archetype & Key Takeaway | Full Case Study |
+| :--- | :--- | :--- |
+| **`@propertygiantsg`** (PropertyGiant Singapore) | **24-Reel Landed Case Study (Sept–Dec 2026)**: Proves **2.03x view lift** from price-anchored hooks (`11.1K` vs `5.5K` mean views), **Live-Action → 3D AI Staging Morphs** (`22.7K` peak), and **4–5 account IG Collab pooling** — while exposing the **"Comment Paradox"** (`2.1` avg comments / `0.30` per 1K views due to zero information gap and off-platform WhatsApp CTAs) and how `propertyspy` / `alvanassets` can pair their visual authority with ChatbotX comment triggers. | [`case-studies/propertygiantsg.md`](./case-studies/propertygiantsg.md) |

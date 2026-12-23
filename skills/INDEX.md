@@ -142,6 +142,7 @@ Pipeline type skills provide production guidance for specific video formats, ind
 | Character Animation Pipeline | `pipelines/character-animation/` | Rigged local cartoon characters, pose libraries, action timelines, SVG/Canvas/Remotion/HyperFrames rendering |
 | Cinematic | `creative/cinematic.md` | Letterbox, film pacing, layered audio, color grading |
 | Real Estate Viral Frameworks | `creative/real-estate-viral-frameworks.md` | Optional creative menu & unified PropSpyandCEO knowledge/media pool for `@propertyspy` and `alvanassets` videos |
+| ↳ Case Study: `@propertygiantsg` | `creative/case-studies/propertygiantsg.md` | 24-Reel audit of PropertyGiant Singapore: hooks, AI staging morphs, IG Collab pooling, and comment mechanics |
 
 ## Pipeline Stage Director Skills
 
